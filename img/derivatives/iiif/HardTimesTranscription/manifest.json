@@ -16,7 +16,7 @@ layout: none
     },
     "value": {
       "en": [
-        "© Digital Dickens Notes Project (DDNP) 2023<br>Editorial annotations by Adam Grener.<br>Editorial content, including annotations, is licensed under a Creative Commons CC BY-NC-SA 4.0 License.<br>The Hard Times Working Notes are part of the novel manuscript, which is held by the Victoria and Albert Museum's National Art Library. "
+        "© Digital Dickens Notes Project (DDNP) 2023<br>Editorial annotations by Adam Grener.<br>Editorial content, including annotations, is licensed under a Creative Commons CC BY-NC-SA 4.0 License.<br>The Hard Times Working Notes are part of the novel manuscript, which is held by the Victoria and Albert Museum's National Art Library.<br>Manuscript images © Victoria and Albert Museum, London."
       ]
     }
   },
@@ -34,10 +34,29 @@ layout: none
           "@id": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWNMems.json",
           "@type": "sc:Canvas",
           "label": "HT_WN_Mems",
-          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWNMems/full/169,/0/default.jpg",
-          "height": 2100,
-          "width": 2700,
+          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWNMems/full/156,/0/default.jpg",
+          "height": 1875,
+          "width": 2500,
           "images": [
+            {
+              "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWNMems/annotation/manuscript.json",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2012FG2678/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "label": "Manuscript (V&A, Forster MS 163, folio 1 recto)",
+                "format": "image/jpeg",
+                "width": 5440,
+                "height": 4080,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2012FG2678",
+                  "profile": "http://iiif.io/api/image/2/level1.json"
+                }
+              },
+              "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWNMems.json"
+            },
             {
               "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWNMems/annotation/6.json",
               "@type": "oa:Annotation",
@@ -46,13 +65,14 @@ layout: none
                 "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWNMems/full/full/0/default.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "height": 2100,
-                "width": 2700,
+                "height": 1875,
+                "width": 2500,
                 "service": {
                   "@context": "http://iiif.io/api/image/2/context.json",
                   "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWNMems",
                   "profile": "http://iiif.io/api/image/2/level2.json"
-                }
+                },
+                "label": "Transcription"
               },
               "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWNMems.json"
             }
@@ -69,10 +89,29 @@ layout: none
           "@id": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN01.json",
           "@type": "sc:Canvas",
           "label": "HT_WN_01",
-          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN01/full/169,/0/default.jpg",
-          "height": 2100,
-          "width": 2700,
+          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN01/full/156,/0/default.jpg",
+          "height": 1875,
+          "width": 2500,
           "images": [
+            {
+              "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN01/annotation/manuscript.json",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2012FG2679/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "label": "Manuscript (V&A, Forster MS 163, folio 2 recto)",
+                "format": "image/jpeg",
+                "width": 5440,
+                "height": 4080,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2012FG2679",
+                  "profile": "http://iiif.io/api/image/2/level1.json"
+                }
+              },
+              "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN01.json"
+            },
             {
               "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN01/annotation/1.json",
               "@type": "oa:Annotation",
@@ -81,13 +120,14 @@ layout: none
                 "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN01/full/full/0/default.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "height": 2100,
-                "width": 2700,
+                "height": 1875,
+                "width": 2500,
                 "service": {
                   "@context": "http://iiif.io/api/image/2/context.json",
                   "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN01",
                   "profile": "http://iiif.io/api/image/2/level2.json"
-                }
+                },
+                "label": "Transcription"
               },
               "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN01.json"
             }
@@ -104,10 +144,29 @@ layout: none
           "@id": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN02.json",
           "@type": "sc:Canvas",
           "label": "HT_WN_02",
-          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN02/full/169,/0/default.jpg",
-          "height": 2100,
-          "width": 2700,
+          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN02/full/156,/0/default.jpg",
+          "height": 1875,
+          "width": 2500,
           "images": [
+            {
+              "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN02/annotation/manuscript.json",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2012FG2680/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "label": "Manuscript (V&A, Forster MS 163, folio 3 recto)",
+                "format": "image/jpeg",
+                "width": 5440,
+                "height": 4080,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2012FG2680",
+                  "profile": "http://iiif.io/api/image/2/level1.json"
+                }
+              },
+              "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN02.json"
+            },
             {
               "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN02/annotation/2.json",
               "@type": "oa:Annotation",
@@ -116,13 +175,14 @@ layout: none
                 "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN02/full/full/0/default.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "height": 2100,
-                "width": 2700,
+                "height": 1875,
+                "width": 2500,
                 "service": {
                   "@context": "http://iiif.io/api/image/2/context.json",
                   "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN02",
                   "profile": "http://iiif.io/api/image/2/level2.json"
-                }
+                },
+                "label": "Transcription"
               },
               "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN02.json"
             }
@@ -139,10 +199,29 @@ layout: none
           "@id": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN03.json",
           "@type": "sc:Canvas",
           "label": "HT_WN_03",
-          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN03/full/169,/0/default.jpg",
-          "height": 2100,
-          "width": 2700,
+          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN03/full/156,/0/default.jpg",
+          "height": 1875,
+          "width": 2500,
           "images": [
+            {
+              "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN03/annotation/manuscript.json",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2012FG2694/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "label": "Manuscript (V&A, Forster MS 163, folio 4 recto)",
+                "format": "image/jpeg",
+                "width": 5440,
+                "height": 4080,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2012FG2694",
+                  "profile": "http://iiif.io/api/image/2/level1.json"
+                }
+              },
+              "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN03.json"
+            },
             {
               "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN03/annotation/3.json",
               "@type": "oa:Annotation",
@@ -151,13 +230,14 @@ layout: none
                 "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN03/full/full/0/default.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "height": 2100,
-                "width": 2700,
+                "height": 1875,
+                "width": 2500,
                 "service": {
                   "@context": "http://iiif.io/api/image/2/context.json",
                   "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN03",
                   "profile": "http://iiif.io/api/image/2/level2.json"
-                }
+                },
+                "label": "Transcription"
               },
               "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN03.json"
             }
@@ -174,10 +254,29 @@ layout: none
           "@id": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN04.json",
           "@type": "sc:Canvas",
           "label": "HT_WN_04",
-          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN04/full/169,/0/default.jpg",
-          "height": 2100,
-          "width": 2700,
+          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN04/full/156,/0/default.jpg",
+          "height": 1875,
+          "width": 2500,
           "images": [
+            {
+              "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN04/annotation/manuscript.json",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2012FG2685/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "label": "Manuscript (V&A, Forster MS 163, folio 5 recto)",
+                "format": "image/jpeg",
+                "width": 5440,
+                "height": 4080,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2012FG2685",
+                  "profile": "http://iiif.io/api/image/2/level1.json"
+                }
+              },
+              "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN04.json"
+            },
             {
               "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN04/annotation/4.json",
               "@type": "oa:Annotation",
@@ -186,13 +285,14 @@ layout: none
                 "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN04/full/full/0/default.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "height": 2100,
-                "width": 2700,
+                "height": 1875,
+                "width": 2500,
                 "service": {
                   "@context": "http://iiif.io/api/image/2/context.json",
                   "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN04",
                   "profile": "http://iiif.io/api/image/2/level2.json"
-                }
+                },
+                "label": "Transcription"
               },
               "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN04.json"
             }
@@ -209,10 +309,29 @@ layout: none
           "@id": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN05.json",
           "@type": "sc:Canvas",
           "label": "HT_WN_05",
-          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN05/full/169,/0/default.jpg",
-          "height": 2100,
-          "width": 2700,
+          "thumbnail": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN05/full/156,/0/default.jpg",
+          "height": 1875,
+          "width": 2500,
           "images": [
+            {
+              "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN05/annotation/manuscript.json",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://framemark.vam.ac.uk/collections/2012FG2684/full/full/0/default.jpg",
+                "@type": "dctypes:Image",
+                "label": "Manuscript (V&A, Forster MS 163, folio 6 recto)",
+                "format": "image/jpeg",
+                "width": 5440,
+                "height": 4080,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://framemark.vam.ac.uk/collections/2012FG2684",
+                  "profile": "http://iiif.io/api/image/2/level1.json"
+                }
+              },
+              "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN05.json"
+            },
             {
               "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN05/annotation/5.json",
               "@type": "oa:Annotation",
@@ -221,13 +340,14 @@ layout: none
                 "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN05/full/full/0/default.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "height": 2100,
-                "width": 2700,
+                "height": 1875,
+                "width": 2500,
                 "service": {
                   "@context": "http://iiif.io/api/image/2/context.json",
                   "@id": "{{ '/' | absolute_url }}img/derivatives/iiif/HardTimesTranscription/HTWN05",
                   "profile": "http://iiif.io/api/image/2/level2.json"
-                }
+                },
+                "label": "Transcription"
               },
               "on": "{{ '/' | absolute_url }}canvas/img/derivatives/iiif/HardTimesTranscription/HTWN05.json"
             }
