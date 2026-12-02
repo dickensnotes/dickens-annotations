@@ -8,3 +8,9 @@ collections:
   customviews:
     output: true
     peramlink: /customviews/:name
+
+# Build tooling and its inputs; not part of the published site
+exclude:
+  - tools
+  - manuscripts
+  - incoming

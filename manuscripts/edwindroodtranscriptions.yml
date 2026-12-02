@@ -1,0 +1,24 @@
+slug: edwindroodtranscriptions
+label: Edwin Drood Transcriptions
+description: Transcriptions of the Working Notes for Charles Dickens's The Mystery of Edwin Drood
+attribution:
+- Digital Dickens Notes Project
+canvases:
+- name: EDWN01
+  label: ED_WN_01
+  transcription: EDWN01.jpg
+- name: EDWN02
+  label: ED_WN_02
+  transcription: EDWN02.jpg
+- name: EDWN03
+  label: ED_WN_03
+  transcription: EDWN03.jpg
+- name: EDWN04
+  label: ED_WN_04
+  transcription: EDWN04.jpg
+- name: EDWN05
+  label: ED_WN_05
+  transcription: EDWN05.jpg
+- name: EDWN06
+  label: ED_WN_06
+  transcription: EDWN06.jpg
