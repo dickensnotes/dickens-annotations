@@ -177,6 +177,15 @@ def test_build_explains_a_missing_image(tmp_path, monkeypatch):
         bm.build(config_path, tmp_path)
 
 
+def test_a_missing_or_broken_config_is_explained(tmp_path):
+    with pytest.raises(bm.ConfigError, match="There is no .*nosuchslug.yml: check the slug"):
+        bm.load_config(tmp_path / "nosuchslug.yml")
+    broken = tmp_path / "broken.yml"
+    broken.write_text("slug: [unclosed\n")
+    with pytest.raises(bm.ConfigError, match="not valid YAML"):
+        bm.load_config(broken)
+
+
 def test_config_file_must_be_named_after_its_slug(tmp_path):
     import yaml
     config_path = tmp_path / "other.yml"

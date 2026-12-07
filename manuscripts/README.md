@@ -7,7 +7,7 @@ images into what the site and the annotation editor need:
 - zoomable IIIF tiles in `img/derivatives/iiif/<slug>/<canvas>/`
 - the manifest, `img/derivatives/iiif/<slug>/manifest.json`
 - an empty annotation list for each page, `_annotations/<canvas>-list.json`
-  (the editor saves annotations to a page only if its list exists)
+  (a page's published annotations appear on the site only through its list)
 
 Use the same steps to add pages to a manuscript, change its credits, or add
 V&A photographs under existing transcriptions.

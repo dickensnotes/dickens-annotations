@@ -19,12 +19,19 @@ permissions:
 concurrency:
   group: build-manuscript-${{ github.ref }}
 
+defaults:
+  run:
+    # GitHub adds pipefail only when the shell is named: without it, a failed
+    # build piped to tee would pass and its partial output be committed.
+    shell: bash
+
 jobs:
   build:
     runs-on: ubuntu-latest
     env:
       SLUG: ${{ inputs.slug }}
       BRANCH: ${{ github.ref_name }}
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - name: Refuse to run on main
         if: github.ref_name == github.event.repository.default_branch
@@ -32,9 +39,9 @@ jobs:
           echo "::error::Run this on the branch you uploaded the images to, not on ${BRANCH}."
           exit 1
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -42,7 +49,7 @@ jobs:
         run: pip install iiif Pillow PyYAML pytest
 
       - name: Test the tool
-        run: python -m pytest -q tools
+        run: python -m pytest -q -p no:cacheprovider tools
 
       - name: Build
         run: python tools/build_manuscript.py "manuscripts/${SLUG}.yml" 2>&1 | tee "$RUNNER_TEMP/build-report.txt"
@@ -51,7 +58,9 @@ jobs:
         run: |
           git config user.name "GitHub Action"
           git config user.email "action@github.com"
-          git add -A
+          # Only what the tool writes; incoming/ only if it was ever there
+          git add -A -- img/derivatives/iiif _annotations
+          git add -A -- incoming 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Nothing changed." | tee -a "$RUNNER_TEMP/build-report.txt"
           else
@@ -67,5 +76,7 @@ jobs:
             echo '```'
             cat "$RUNNER_TEMP/build-report.txt" 2>/dev/null || echo "The build did not finish: open the Build step above for the reason."
             echo '```'
-            echo "[Create pull request](${{ github.server_url }}/${{ github.repository }}/compare/${{ github.event.repository.default_branch }}...${BRANCH}?expand=1)"
+            if [ "${{ job.status }}" = success ]; then
+              echo "[Create pull request](${{ github.server_url }}/${{ github.repository }}/compare/${{ github.event.repository.default_branch }}...${BRANCH}?expand=1)"
+            fi
           } >> "$GITHUB_STEP_SUMMARY"

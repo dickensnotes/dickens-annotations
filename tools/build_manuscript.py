@@ -45,7 +45,13 @@ class ConfigError(Exception):
 # --- Config ---------------------------------------------------------------
 
 def load_config(path):
-    config = yaml.safe_load(Path(path).read_text())
+    path = Path(path)
+    if not path.is_file():
+        raise ConfigError(f"There is no {path.as_posix()}: check the slug, or add that file to your branch.")
+    try:
+        config = yaml.safe_load(path.read_text())
+    except yaml.YAMLError as error:
+        raise ConfigError(f"{path.name} is not valid YAML: {error}") from None
     validate_config(config)
     return config
 
