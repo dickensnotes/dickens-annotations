@@ -37,9 +37,9 @@ order: 2
     "resource": [
         {
             "@type": "dctypes:Text",
-            "chars": "<p>ED.I.TEST1</p><p>End-to-end test.</p><p>Temporary annotation made by the pipeline test. Delete before publishing.</p>",
+            "chars": "<p>ED.I.TEST1</p><p>End-to-end test. Edited.</p><p>Temporary annotation made by the pipeline test. Delete before publishing.</p>",
             "format": "text/html"
         }
     ],
-    "oa:serializedAt": "2026-12-07T01:24:00.349Z"
+    "oa:serializedAt": "2026-12-07T01:25:10.592Z"
 }
